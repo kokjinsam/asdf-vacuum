@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+cat <<'EOF'
+Installs the vacuum OpenAPI, AsyncAPI, and JSON Schema linter from official GitHub release archives.
+EOF

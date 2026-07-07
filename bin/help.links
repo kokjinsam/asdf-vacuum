@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+cat <<'EOF'
+vacuum: https://github.com/daveshanley/vacuum
+vacuum docs: https://quobix.com/vacuum/
+EOF
